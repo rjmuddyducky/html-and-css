@@ -1,0 +1,404 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    position: relative;
+}
+
+h1, h2, h3,
+h4, h5, h6 {
+    font-family: Kaushan Script;
+    font-size: 2em;
+}
+
+header {
+    font-family: Notable;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: pink;
+    height: 15vh;
+    width: 100vw;
+    font-size: 5rem;
+    z-index: 10;
+    box-shadow: 3px 3px 8px white;
+}
+
+
+
+nav {
+    padding: 10px;
+    font-family: Notable;
+    position: fixed;
+    top: 9rem;
+    left: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(to right, pink, white, pink);
+    height: 70vh;
+    width: 22vw;
+    font-size: 2rem;
+    border: 5px solid black;
+    border-radius: 40px;
+    box-shadow: .5em .5em 2em black;
+    z-index: 10;
+}
+
+
+nav a {
+    display: flex;
+    padding: 1rem;
+    color: black;
+    border: 2px solid transparent;
+    transition: background-color 0.1s ease;
+    cursor: pointer;
+    font-size: x-large; 
+}
+
+nav a:hover {
+    background: linear-gradient(to top, #a294c7, lightgray, #a294c7);
+    border: 3px solid black;
+    border-radius: 20px;
+    
+}
+
+.contactLinksContainer {
+    position: relative;
+    top: 2vh;
+    background-color: black;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    align-content: center;
+    justify-content: space-evenly;
+    width: 20vw;
+}
+
+.contactLinks img {
+    height: 5vh;
+    width: 5vh;
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.contactLinksContainer a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    height: 8vh;
+    width: 8vh;
+    border-radius: 50%;
+    transition: background-color 0.1s ease;
+}
+.contactLinksContainer a:hover {
+  background: linear-gradient(to top, #a294c7, lightgray, #a294c7);
+}
+
+#home,
+#experience,
+#aboutMe,
+#contactMe {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+#home,
+#aboutMe {
+    position: relative;
+    display: flex;
+    background-color: black;
+    color: white;
+}
+
+nav img {
+    display: flex;
+    margin-right: 2vw;
+    margin-left: 1vw;
+    flex-direction: row;
+    height: 2em;
+    width: 2em;
+}
+
+
+#experience,
+#contactMe {
+    position: relative;
+    background-color: pink;
+    border: 5px solid black;
+}
+
+
+#homeImage {
+    position: absolute;
+    top: 12rem;
+    left: 15rem;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+    height: 60vh;
+    width: 50vw;
+    background: linear-gradient(to top, #a294c7, lightgray, #a294c7);
+    border-radius: 40px;
+}
+
+#name {
+    display: flex;
+    position: absolute;
+    top: 14rem;
+    left: 55rem;
+    height: 50vh;
+    width: 40vw;
+    background: linear-gradient(to right, pink, white, pink);
+    border: 5px solid black;
+    box-shadow: .5em .5em 2em black;   
+    border-radius: 40px;
+    color: black;
+    padding: 20px;
+    font-size: small;
+}
+
+#name span {
+    font-family: Notable;
+    font-size: 2em;
+}
+
+#name h4 {
+    padding-top: 5vh;
+}
+#name button {
+    padding: 10px;
+    height: 10vh;
+    width: 10vw;
+    font-family: Notable;
+    background-color: black;
+    color: #a294c7;
+    border: 3px solid black;
+    border-radius: 40px;
+}
+
+#name button:hover {
+    background: linear-gradient(to top, #a294c7, lightgray, #a294c7);
+    color: black;
+}
+.nameContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  height: 100%;
+}
+
+#homeImage > img {
+    display: flex;
+    height: 25rem;
+    width: 25rem;
+    border-radius: 50%;
+    box-shadow: .5em .5em 2em black;
+    
+}
+
+/* ______ SECTION 2 STYLING __________ */
+#gridContainer1 {
+  position: absolute;
+  left: 27vw;
+  top: 18vh;
+  height: 75vh;
+  width: 70%;
+  background: linear-gradient(to top, #a294c7, lightgray, #a294c7);
+  border: 5px solid black;
+  border-radius: 40px;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+#gridContainer1::-webkit-scrollbar {
+  display: none;
+}
+
+.gridList1 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: minmax(100px, 1fr); 
+  gap: 2rem;
+
+}
+
+.gridList1 li {
+  background-color: black;
+  height: 30vh;
+  color: white;
+  padding: 1rem;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ______ SECTION 3 STYLING __________ */
+
+#section3Container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: black;
+    font-size: x-small;
+}
+
+#section3Container > div {
+    position: relative;
+    left: 42.5em;
+    top: 12em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 8rem;
+    width: 8rem;
+    border-radius: 50%;
+    background: conic-gradient(from 0deg, #a294c7, lightgray, #a294c7);
+    
+}
+
+#section3Container > div:hover {
+    background-color: black;
+    border: 5px solid #a294c7;
+}
+
+#aboutMeWindow {
+    font-family: cursive;
+    font-weight: bolder;
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+    position: relative;
+    left: 32vw;
+    top: 15vh;
+    height: 80vh;
+    width: 50vw;
+    background-color: black;
+    border-radius: 40px;
+}
+#aboutMeWindow > div {
+    position: relative;
+    top: 2vh;
+    gap: 5vh;
+    height: 17vh;
+    width: 100%;
+    background-color: transparent;
+    border-radius: 30px;
+    align-content: space-evenly;
+    font-size: small;
+    border-bottom: 3px solid pink;
+}
+
+.aboutMeDetails {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    height: 15vh;
+    width: 10vw;
+    padding: 10px;
+    border-radius: 40px;
+    transition: background-color 0.1s ease;
+}
+
+.aboutMeDetails:hover {
+    border: 2px solid white;
+    color: black;
+}
+
+.aboutMeDetails p {
+  word-wrap: break-word;
+  white-space: normal; 
+  color: #a294c7;   
+  font-size: medium;
+}
+.aboutMeDetails > img {
+    height: 2rem;
+    width: 2rem;
+    filter: invert(1);
+}
+
+#aboutMeIntro,
+#aboutMeEd,
+#aboutMeCert,
+#aboutMeLan {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 15px
+}
+
+/* ______ SECTION 4 STYLING __________ */
+#contactMe form {
+    position: relative;
+    top: 9rem;
+    right: 11rem;
+    height: 75vh;
+    width: 50vw;
+    margin-left: auto;
+    border-radius: 40px;
+    background-color: black;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+}
+
+#formContentsContainer {
+    position: absolute;
+    padding: 20px;
+    right: 3.5vw;
+    top: 5vh;
+    background: linear-gradient(to top, #a294c7, lightgray, #a294c7);
+    height: 65vh;
+    width: 43vw;
+    border-radius: 20px;
+    display: flex;
+    gap: 1rem;
+}
+
+.inputBox {
+    height: 5vh;
+    width: 20vw;
+}
+#messageBox {
+    height: 30vh;
+    width: 20vw;
+    resize: none;
+    vertical-align: top;
+}
+
+.inputBox,
+#messageBox{
+    font-size: 16px;
+    padding: 15px;
+    gap: 2px;
+    border-radius: 30px;
+    border: 2px solid black
+}
+
+#contactRight {
+    padding-left: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    border-left: 2px solid black;
+
+}
+
+#contactRight img {
+    height: 4rem;
+    width: 4rem;
+}
