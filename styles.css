@@ -221,6 +221,7 @@ nav img {
   padding: 2rem;
 }
 
+
 #gridContainer1::-webkit-scrollbar {
   display: none;
 }
@@ -233,7 +234,7 @@ nav img {
 
 }
 
-.gridList1 li {
+.gridList1 a {
   background-color: black;
   height: 30vh;
   color: white;
@@ -241,6 +242,11 @@ nav img {
   border-radius: 30px;
   display: flex;
   flex-direction: column;
+}
+
+.gridList1 a img {
+    height: 100px;
+    width: 250px;
 }
 
 /* ______ SECTION 3 STYLING __________ */
